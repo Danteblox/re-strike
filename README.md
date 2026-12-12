@@ -2,7 +2,7 @@
 
 **Re:strike is a separate licensed game by valve reconstruction is accepted**
 
-**DO NOT EXPECT TO PASTE AND SUDDENLY HAVE WORKING CS:GO. THIS IS POSTED FOR EDUCATIONAL PURPOSES. I AM NOT RESPONSIBLE FOR THE ACTIONS OF PEOPLE USING THIS**
+**DO NOT EXPECT TO PASTE AND SUDDENLY HAVE WORKING re:strike. THIS IS POSTED FOR EDUCATIONAL PURPOSES. I AM NOT RESPONSIBLE FOR THE ACTIONS OF PEOPLE USING THIS**
 
 ~~sorry, i had to restart the import because a bunch of the shit got all messed up, it will be back up in a few minutes~~
 
