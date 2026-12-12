@@ -1,4 +1,4 @@
-# R:strike sauce
+# Re:strike_src
 
 **Re:strike is a separate licensed game by valve reconstruction is accepted**
 
